@@ -1,0 +1,12 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Apply dark theme by default */
+:root {
+  color-scheme: dark;
+}
+
+html {
+  @apply dark;
+}
